@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@zhanymkanov](https://github.com/zhanymkanov) in [zhanymkanov/fastapi_production_template](https://github.com/zhanymkanov/fastapi_production_template).** Imported under the **Unlicense** license with the original commit history, license, and credits preserved.
+
+---
+
 # FastAPI Template
 This repo is kind of a template I use when starting up new FastAPI projects:
 - easy local development
